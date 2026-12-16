@@ -22,7 +22,7 @@ export const nav = ["Home", "Features", "Preview", "Download", "About"].map((lab
 // Foto per fitur (01–04). shape: "phone" tegak, "wide" lebar, "strip" pita panjang.
 export const featureImages: { src: string; poster?: string; shape: "phone" | "wide" | "strip" | "landscape"; caption: string }[][] = [
   [{ src: "/screenshots/feature-1.mp4", poster: "/screenshots/feature-1-poster.jpg", shape: "phone", caption: "Modern interface" }],
-  [{ src: "/screenshots/mini-player.jpg", shape: "strip", caption: "Mini player" }, { src: "/screenshots/expanded-player.jpg", shape: "landscape", caption: "Expanded player" }],
+  [{ src: "/screenshots/mini-player.jpg", shape: "landscape", caption: "Mini player" }, { src: "/screenshots/expanded-player.jpg", shape: "landscape", caption: "Expanded player" }],
   [{ src: "/screenshots/feature-3-dark.jpg", shape: "phone", caption: "Dark mode" }, { src: "/screenshots/feature-3-light.jpg", shape: "phone", caption: "Light mode" }],
   [{ src: "/screenshots/poster.jpg", shape: "phone", caption: "Fitur" }],
 ];
